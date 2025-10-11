@@ -27,7 +27,7 @@ const PILLARS_TESTIMONIALS = [
   },
   {
     src: "https://res.cloudinary.com/dp4sknsba/image/upload/v1760007829/Amborish_xqum5s.jpg",
-    name: "Amborish Sharma",
+    name: "Amborish Sarmah",
     designation: "General Secretary",
     quote: "Creating a supportive network where students can learn, grow, and collaborate. We organize tech talks, networking events, and mentorship programs to foster meaningful connections."
   },

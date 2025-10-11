@@ -43,10 +43,10 @@ const Footer = () => {
             {/* Social Links */}
             <div className="flex justify-center items-center space-x-3 sm:space-x-4 mb-6 sm:mb-0">
               {[
-                { icon: FaInstagram, label: 'Instagram', color: 'text-pink-400 hover:text-pink-300', url: '#' },
+                { icon: FaInstagram, label: 'Instagram', color: 'text-pink-400 hover:text-pink-300', url: 'https://www.instagram.com/css_nits/?hl=en' },
                 { icon: FaFacebook, label: 'Facebook', color: 'text-blue-400 hover:text-blue-300', url: '#' },
-                { icon: FaLinkedin, label: 'LinkedIn', color: 'text-blue-500 hover:text-blue-400', url: '#' },
-                { icon: FaGithub, label: 'GitHub', color: 'text-gray-400 hover:text-gray-300', url: '#' },
+                { icon: FaLinkedin, label: 'LinkedIn', color: 'text-blue-500 hover:text-blue-400', url: 'https://www.linkedin.com/company/cssnits/posts/?feedView=all' },
+                { icon: FaGithub, label: 'GitHub', color: 'text-gray-400 hover:text-gray-300', url: 'https://github.com/ComputerScienceSoceityNITS/' },
               ].map((social, index) => (
                 <a
                   key={social.label}
@@ -74,7 +74,7 @@ const Footer = () => {
                 { path: '/developers', label: 'Developers' },
                 { path: '/wings', label: 'Wings' },
                 { path: '/editorials', label: 'Editorials' },
-                { path: '/chat', label: 'Chat' },
+                // { path: '/chat', label: 'Chat' },
               ].map((item) => (
                 <li key={item.path}>
                   <Link 
@@ -100,12 +100,12 @@ const Footer = () => {
             <div className="space-y-2 sm:space-y-4 font-mono text-xs sm:text-sm">
               <div className="flex items-center justify-center lg:justify-end text-gray-300">
                 <div className="w-1.5 h-1.5 bg-cyan-400 rounded-full mr-2 sm:mr-3 animate-pulse flex-shrink-0"></div>
-                <span className="break-all text-xs sm:text-sm">contact@cssociety.org</span>
+                <span className="break-all text-xs sm:text-sm">computersciencesociety@cse.nits.ac.in</span>
               </div>
-              <div className="flex items-center justify-center lg:justify-end text-gray-300">
+              {/* <div className="flex items-center justify-center lg:justify-end text-gray-300">
                 <div className="w-1.5 h-1.5 bg-cyan-400 rounded-full mr-2 sm:mr-3 animate-pulse delay-1000 flex-shrink-0"></div>
                 <span className="text-xs sm:text-sm">+91 (555) 123-CODE</span>
-              </div>
+              </div> */}
               <div className="flex items-center justify-center lg:justify-end text-gray-300">
                 <div className="w-1.5 h-1.5 bg-cyan-400 rounded-full mr-2 sm:mr-3 animate-pulse delay-2000 flex-shrink-0"></div>
                 <span className="text-xs sm:text-sm">National Institute of Technology, Silchar</span>
