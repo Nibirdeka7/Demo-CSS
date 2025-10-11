@@ -5,7 +5,7 @@ import Home from './pages/Home'
 import { NavbarDemo } from './components/Navbar'
 import Events from './pages/Events'
 import MoreEvents from './pages/MoreEvents'
-import Auth from './pages/auth';
+import Auth from './pages/Auth';
 import OtpVerification from './pages/OtpVerification';
 import Dashboard from './pages/Dashboard';
 import CompleteProfile from './pages/CompleteProfilePage';
