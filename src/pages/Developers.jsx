@@ -575,6 +575,7 @@ const Developers = () => {
               })}
               {categories[selectedCategory].name} ({getCurrentMembers().length})
             </h2>
+            <div className='flex justify-center items-center'>
             <Carousel className="w-full" key={selectedCategory}>
               {getCurrentMembers().map((member, index) => (
                 <MemberCard
@@ -584,6 +585,7 @@ const Developers = () => {
                 />
               ))}
             </Carousel>
+            </div>
           </div>
         </div>
       </div>
