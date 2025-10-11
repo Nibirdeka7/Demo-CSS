@@ -10,7 +10,7 @@ import OtpVerification from './pages/OtpVerification';
 import Dashboard from './pages/Dashboard';
 import CompleteProfile from './pages/CompleteProfilePage';
 import AuthProvider from './context/AuthContext';
-import AuthCallback from './pages/AuthCallBack'
+import AuthCallback from './pages/AuthCallback'
 import Wings from './pages/Wings';
 import Developers from './pages/Developers';
 import EditorialsComingSoon from './pages/Editorials';
