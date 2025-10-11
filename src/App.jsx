@@ -1,5 +1,5 @@
 import React from 'react'
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom'
 import Member from './pages/Member'
 import Home from './pages/Home'  
 import { NavbarDemo } from './components/Navbar'
@@ -68,13 +68,24 @@ const GuestRoute = ({ children }) => {
 
     return children;
 };
+const NavbarWrapper = () => {
+    const location = useLocation();
+    
+    // Don't show navbar on home page (it will be handled in Home component)
+    if (location.pathname === '/') {
+        return null;
+    }
+    
+    return <NavbarDemo />;
+};
+
 
 
 const App = () => {
   return (
     <AuthProvider>
       <BrowserRouter>
-        <NavbarDemo />
+        <NavbarWrapper />
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/members" element={<Member />} />

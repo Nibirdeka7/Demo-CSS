@@ -112,7 +112,7 @@ function EventCard({
                 <p className="text-xs text-cyan-300 font-mono mb-2 sm:mb-3">
                   {status}
                 </p>
-                <p className="text-gray-300 mb-3 text-xs sm:text-sm line-clamp-3 md:line-clamp-4">
+                <p className="text-gray-300 mb-3 text-xs sm:text-sm ">
                   {description}
                 </p>
                 <p className="text-xs text-cyan-200 mt-2">
